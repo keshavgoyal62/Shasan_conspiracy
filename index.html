@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHASN Conspiracy Card Picker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>SHASN Conspiracy Card Picker</h1>
+
+        <div class="deck-selection">
+            <button id="india-deck">India Deck</button>
+            <button id="us-deck">US Deck</button>
+            <button id="future-deck">Future Deck</button>
+            <button id="rome-deck">Rome Deck</button>
+            <button id="brexit-deck">Brexit Deck</button>
+        </div>
+
+        <div class="next-card-preview">
+            <h2 id="next-card-cost"></h2>
+            <p id="draws-remaining"></p>
+            <button id="buy-card-button" style="display: none;">Buy Card</button>
+        </div>
+
+        <div class="card-display hidden">
+            <h2 id="card-name"></h2>
+            <p id="card-effect"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
